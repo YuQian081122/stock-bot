@@ -1,0 +1,95 @@
+{
+  "enabled": true,
+  "rules": [
+    {
+      "id": "dffcfbd0-c219-4be7-bbd4-e38af389829e",
+      "pattern": "api key",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "541b4c6b-0858-42c7-b8ed-9bdcacb1603c",
+      "pattern": "apikey",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "d5007691-6962-42da-b2d6-5f91e8a4be34",
+      "pattern": "token",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "00b4df17-f0ab-4272-9da8-db1198469496",
+      "pattern": "password",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "14c0fc4c-0564-4e8e-9a8d-2776ede1e057",
+      "pattern": "密碼",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "81a42282-b31d-4098-86d0-6084a44fde91",
+      "pattern": "身分證",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "4e421be4-29f9-4a9a-8ce1-b7a5c033bc12",
+      "pattern": "信用卡",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    },
+    {
+      "id": "aaed8f46-3143-4b46-b75f-5a286c57156d",
+      "pattern": "secret",
+      "matchMode": "contains",
+      "scope": "global",
+      "enabled": true,
+      "source": "preset",
+      "presetId": "conservative",
+      "createdAt": "2026-06-04T12:55:54.457Z",
+      "updatedAt": "2026-06-04T12:55:54.457Z"
+    }
+  ],
+  "hits": [],
+  "preset": "conservative"
+}

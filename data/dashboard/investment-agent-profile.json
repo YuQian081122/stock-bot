@@ -1,0 +1,29 @@
+{
+  "agentMode": "steady",
+  "memoryDepth": "medium",
+  "memoryFirewallPreset": "conservative",
+  "enabledCapabilities": [
+    "news-summary",
+    "technical-brief",
+    "risk-alert",
+    "stock-compare"
+  ],
+  "memoryPolicy": {
+    "includeSessionHistory": true,
+    "includeLongTermMemory": true,
+    "saveUserPreferences": true,
+    "maxHistoryMessages": 18
+  },
+  "statusSummary": {
+    "agentModeLabel": "穩健助理",
+    "memoryDepthLabel": "中（推薦）",
+    "dataProtectionLabel": "保守保護",
+    "enabledCapabilityLabels": [
+      "新聞摘要",
+      "技術指標解讀",
+      "風險提醒",
+      "股票比較"
+    ]
+  },
+  "updatedAt": "2026-06-04T12:55:54.457Z"
+}
